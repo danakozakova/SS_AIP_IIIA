@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIP | 10_02 — Zadanie: Prieskum konkurencie, positioning a vlastné logo</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8fafc; color: #1e293b; font-size: 18px; line-height: 1.7; }
+
+nav { position: sticky; top: 0; background: #1e1b4b; color: white; display: flex; gap: .35rem; padding: .6rem 1.8rem; flex-wrap: wrap; z-index: 100; align-items: center; }
+nav strong { color: white; margin-right: .6rem; font-size: .92rem; }
+nav a { color: #a5b4fc; text-decoration: none; font-size: .85rem; padding: .28rem .8rem; border-radius: .3rem; }
+nav a:hover { background: #312e81; color: white; }
+
+section { max-width: 920px; margin: 0 auto; padding: 2.4rem 1.8rem 2rem; border-bottom: 1px solid #e2e8f0; }
+section:last-child { border-bottom: none; }
+
+h1 { font-size: 2rem; color: #1e1b4b; margin-bottom: .5rem; }
+h2 { font-size: 1.5rem; color: #312e81; margin-bottom: 1rem; padding-bottom: .4rem; border-bottom: 2px solid #e0e7ff; }
+h3 { font-size: 1.12rem; color: #4338ca; margin: 1.2rem 0 .45rem; }
+p { margin-bottom: .8rem; }
+ul, ol { margin: .4rem 0 .9rem 1.5rem; }
+li { margin-bottom: .45rem; }
+
+code { background: #e0e7ff; color: #3730a3; padding: .12rem .42rem; border-radius: .28rem; font-size: .88em; font-family: 'Cascadia Code', 'Fira Code', monospace; }
+kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: .28rem; font-size: .84em; font-family: 'Cascadia Code', monospace; }
+
+.info { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.tip { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.warn { background: #fff7ed; border-left: 4px solid #f97316; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.uloha { background: white; border: 1px solid #cbd5e1; border-left: 5px solid #4f46e5; border-radius: .6rem; padding: 1.15rem 1.4rem; margin: 1.1rem 0; }
+
+.check { list-style: none; margin-left: 0; }
+.check li::before { content: "☐ "; color: #4f46e5; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>AIP · III.A · 10_02 · Žiacky list</strong>
+  <a href="#krok1">1. Prieskum konkurencie</a>
+  <a href="#krok2">2. Positioning</a>
+  <a href="#krok3">3. Vizuálne smery</a>
+  <a href="#krok4">4. Vlastné logo</a>
+  <a href="#kontrola">Kontrola</a>
+</nav>
+
+<section id="uvod">
+  <h1>Hodina 2: Prieskum konkurencie, positioning a vlastné logo</h1>
+  <p>Dnes nejdeme slepo písať „urob mi logo“. Ideme pomaly a dôkladne podľa overeného postupu (<a href="https://stiburekmartin.cz/blog/zapomen-na-tuctovou-ai-grafiku" target="_blank">M. Stibůrek</a>): najprv preskúmame konkurenciu, nájdeme si vlastné miesto na trhu a až potom vytvoríme čisté logo, ktoré bude fungovať na svetlom aj tmavom pozadí.</p>
+</section>
+
+<section id="krok1">
+  <h2>Krok 1 — Prieskum konkurencie (čo robia všetci rovnako?)</h2>
+  <div class="uloha">
+    <ol>
+      <li>Otvor svoj priečinok projektu (s <code>ZADANIE.md</code>) v <strong>Antigravity</strong> (príp. si pomôž vyhľadávaním na webe).</li>
+      <li>Napíš AI vlastný prompt, v ktorom ju požiadaš o prieskum <strong>5 až 10 podobných firiem</strong> v tvojom odbore (Slovensko / okolie). Pri každej nech krátko zhrnie:
+        <ul>
+          <li>komu predáva a čo sľubuje,</li>
+          <li>aké farby, symboly a štýl loga používa.</li>
+        </ul>
+      </li>
+      <li>Na záver nech AI jasne vypíše: <strong>čo robia všetky tie firmy rovnako</strong> (aké klišé opakujú) a <strong>kde je voľné miesto</strong>, ktorým sa môžeš odlíšiť ty.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok2">
+  <h2>Krok 2 — Vyber si positioning a ručne napíš <code>positioning.md</code></h2>
+  <div class="uloha">
+    <ol>
+      <li>Požiadaj AI, aby z prieskumu navrhla <strong>2 až 3 rôzne positioningy</strong> (rôzne charaktery značky) a k nim prípadne aj návrhy názvu firmy.</li>
+      <li><strong>Iteruj s AI ako šéf firmy:</strong> vyber si jeden smer, uprav ho podľa seba (niečo škrtni, niečo spresni), kým s ním nie si 100 % spokojný.</li>
+      <li>Vo <strong>VS Code</strong> vytvor v priečinku projektu prázdny súbor <strong><code>positioning.md</code></strong> a <strong>ručne vlastnými slovami</strong> (nie copy-paste celého chatu!) doň zapíš:
+        <ul>
+          <li><code># Positioning — Názov mojej firmy</code></li>
+          <li><code>## Čo robí konkurencia rovnako</code> (2–3 odrážky z tvojho prieskumu)</li>
+          <li><code>## Môj positioning</code> — pre koho presne, proti čomu sa vyhradzujem, hlavný sľub jednou vetou a <strong>3 slová charakteru</strong> (napr. <em>presný, čistý, lokálny</em>).</li>
+        </ul>
+      </li>
+      <li>Skontroluj formátovanie náhľadom vo VS Code (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>).</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok3">
+  <h2>Krok 3 — Dva až tri vizuálne smery (bez AI klišé!)</h2>
+  <div class="uloha">
+    <ol>
+      <li>V tom istom rozhovore požiadaj AI, aby podľa tvojho schváleného <code>positioning.md</code> navrhla <strong>2 až 3 odlišné vizuálne smery</strong>: nápad na symbol loga, hlavnú farbu a celkový štýl.</li>
+      <li><strong>Povinné pravidlá v tvojom prompte:</strong>
+        <ul>
+          <li>každý smer sa musí jasne odlíšiť od konkurencie z prieskumu,</li>
+          <li><strong>zákaz automatických klišé:</strong> žiadne štetcové pruhy, neónová žiara, 3D efekty, dúhové prechody ani falošné odznaky,</li>
+          <li>ak AI nemá obrázkový model, nech navrhne slovný koncept alebo jednoduchý čistý geometrický SVG návrh (a náčrt nech nevydáva za hotové logo).</li>
+        </ul>
+      </li>
+      <li>Vyber si <strong>1 vizuálny smer</strong> a dolaď ho s AI, kým ti sedí k tvojej firme.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok4">
+  <h2>Krok 4 — Finálne logo pre svetlé aj tmavé pozadie (v priečinku <code>img/</code>)</h2>
+  <div class="uloha">
+    <ol>
+      <li>Vytvor vo svojom priečinku projektu podpriečinok <code>img</code>.</li>
+      <li>Priprav <strong>2 varianty svojho loga</strong> (podľa toho, na akom pozadí stojí):
+        <ul>
+          <li><strong><code>img/logo-svetle.svg</code></strong> (alebo priehľadné <code>.png</code>) — tmavší znak na svetlé/biele pozadie,</li>
+          <li><strong><code>img/logo-tmave.svg</code></strong> (alebo priehľadné <code>.png</code>) — svetlý/biely znak na tmavé pozadie.</li>
+        </ul>
+      </li>
+      <li><strong>Kontrola kvality loga:</strong>
+        <ul>
+          <li>Ak máš <code>.svg</code>, otvor ho vo VS Code — má obsahovať <strong>čisté geometrické tvary/krivky</strong> (napr. <code>&lt;rect&gt;</code>, <code>&lt;circle&gt;</code>, <code>&lt;path&gt;</code>), <strong>nie</strong> vložený dlhý blok rozmazaného obrázka!</li>
+          <li>Otvor oba súbory v prehliadači a over, že okolo loga nie je rušivý biely/čierny štvorec a symbol je čitateľný aj zmenšený.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+  <div class="tip">
+    <strong>Neboj sa upravovať!</strong> Prvý návrh od AI býva málokedy najlepší. Dobrý majiteľ firmy povie: <em>„Zjednoduš to, nech je to čistejšie a čitateľné aj v malej ikone.“</em>
+  </div>
+</section>
+
+<section id="kontrola">
+  <h2>Kontrolný zoznam na koniec hodiny</h2>
+  <ul class="check">
+    <li>Urobil som prieskum aspoň 5 konkurenčných firiem a viem povedať, čím sa moja značka odlišuje.</li>
+    <li>Mám ručne napísaný súbor <code>positioning.md</code> vo VS Code (overený cez <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>).</li>
+    <li>Porovnal som 2–3 vizuálne smery bez tuctových efektov (štetce, žiara, dúhové prechody).</li>
+    <li>V priečinku <code>img/</code> mám uložené obe varianty loga — pre svetlé aj tmavé pozadie (čisté SVG krivky alebo priehľadné PNG).</li>
+  </ul>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIP | 10_01 — Zadanie: Nápad a ručný ZADANIE.md</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8fafc; color: #1e293b; font-size: 18px; line-height: 1.7; }
+
+nav { position: sticky; top: 0; background: #1e1b4b; color: white; display: flex; gap: .35rem; padding: .6rem 1.8rem; flex-wrap: wrap; z-index: 100; align-items: center; }
+nav strong { color: white; margin-right: .6rem; font-size: .92rem; }
+nav a { color: #a5b4fc; text-decoration: none; font-size: .85rem; padding: .28rem .8rem; border-radius: .3rem; }
+nav a:hover { background: #312e81; color: white; }
+
+section { max-width: 920px; margin: 0 auto; padding: 2.5rem 1.8rem 2rem; border-bottom: 1px solid #e2e8f0; }
+section:last-child { border-bottom: none; }
+
+h1 { font-size: 2rem; color: #1e1b4b; margin-bottom: .5rem; }
+h2 { font-size: 1.5rem; color: #312e81; margin-bottom: 1rem; padding-bottom: .4rem; border-bottom: 2px solid #e0e7ff; }
+h3 { font-size: 1.15rem; color: #4338ca; margin: 1.3rem 0 .5rem; }
+p { margin-bottom: .8rem; }
+ul, ol { margin: .4rem 0 .9rem 1.5rem; }
+li { margin-bottom: .45rem; }
+
+code { background: #e0e7ff; color: #3730a3; padding: .12rem .42rem; border-radius: .28rem; font-size: .88em; font-family: 'Cascadia Code', 'Fira Code', monospace; }
+kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: .28rem; font-size: .84em; font-family: 'Cascadia Code', monospace; }
+
+.info { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.tip { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.warn { background: #fff7ed; border-left: 4px solid #f97316; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.uloha { background: white; border: 1px solid #cbd5e1; border-left: 5px solid #4f46e5; border-radius: .6rem; padding: 1.15rem 1.4rem; margin: 1.1rem 0; }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .92rem; background: white; }
+th { background: #312e81; color: white; padding: .65rem .9rem; text-align: left; }
+td { padding: .6rem .9rem; border-bottom: 1px solid #e2e8f0; }
+tr:nth-child(even) td { background: #f8fafc; }
+
+.check { list-style: none; margin-left: 0; }
+.check li::before { content: "☐ "; color: #4f46e5; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>AIP · III.A · 10_01 · Žiacky list</strong>
+  <a href="#krok1">1. Téma</a>
+  <a href="#krok2">2. Priečinok</a>
+  <a href="#krok3">3. Markdown</a>
+  <a href="#krok4">4. ZADANIE.md</a>
+  <a href="#krok5">5. Kritika od AI</a>
+  <a href="#kontrola">Kontrola</a>
+</nav>
+
+<section id="uvod">
+  <h1>Hodina 1: Nápad, priečinok projektu a vlastný <code>ZADANIE.md</code></h1>
+  <p>Začíname 5-hodinový projekt, v ktorom pomaly a dôkladne vytvoríš vlastnú značku, logo aj modernú webstránku pre svoju remeselnú mikro-firmu a zverejníš ju na internete. Dnes pripravíme <strong>pevný základ</strong> — ešte žiadny kód, ale jasné zadanie, ktorému bude rozumieť zákazník aj AI.</p>
+
+  <div class="info">
+    <strong>Pravidlo dnešnej hodiny:</strong> Súbor <code>ZADANIE.md</code> píšeš <strong>ručne od prázdneho súboru vo VS Code</strong> vlastnými slovami. Nekopíruj hotový text z internetu ani od AI — teraz si šéf firmy ty.
+  </div>
+</section>
+
+<section id="krok1">
+  <h2>Krok 1 — Vyber si tému vlastnej mikro-firmy</h2>
+  <p>Vyber si <strong>jednu</strong> konkrétnu službu z okolia (alebo vymysli vlastnú):</p>
+  <ul>
+    <li>Elektroinštalácie v rodinných domoch a bytoch (lokálna firma na Orave)</li>
+    <li>Opravy a servis domácich spotrebičov alebo elektroniky</li>
+    <li>Montáž fotovoltiky, nabíjačiek pre elektromobily (wallboxov) alebo alarmov</li>
+    <li>Požičovňa alebo servis e-bikov a elektrokolobežiek</li>
+    <li>Ozvučenie a osvetlenie malých akcií, stužkových a rodinných osláv</li>
+    <li>Vlastný nápad (domáce remeslo, dielňa, hobby služba)</li>
+  </ul>
+</section>
+
+<section id="krok2">
+  <h2>Krok 2 — Založ priečinok projektu vo VS Code</h2>
+  <div class="uloha">
+    <ol>
+      <li>Na svojom disku (v priečinku pre AIP) vytvor nový priečinok s jednoduchým názvom <strong>bez medzier a diakritiky</strong> (napr. <code>elektro-orava</code> alebo <code>servis-ebike</code>).</li>
+      <li>Otvor tento priečinok vo <strong>Visual Studio Code</strong> (<em>File → Open Folder</em>).</li>
+      <li>Vytvor v ňom prázdny súbor s presným názvom <code>ZADANIE.md</code> (veľké písmená, prípona <code>.md</code>).</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok3">
+  <h2>Krok 3 — 5 značiek Markdownu, ktoré dnes použiješ</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Prvok</th>
+        <th>Zápis v súbore <code>.md</code></th>
+        <th>Na čo slúži</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Hlavný nadpis</td><td><code># Názov mojej firmy</code></td><td>Názov dokumentu na 1. riadku</td></tr>
+      <tr><td>Podnadpis</td><td><code>## 1. Účel</code></td><td>Rozdelenie na prehľadné časti</td></tr>
+      <tr><td>Odrážky</td><td><code>- Prvý bod</code> alebo <code>1. Prvý krok</code></td><td>Zoznamy služieb a sekcií</td></tr>
+      <tr><td>Tučné písmo</td><td><code>**hlavný zákazník**</code></td><td>Zvýraznenie kľúčového slova</td></tr>
+      <tr><td>Názov súboru</td><td><code>`ZADANIE.md`</code></td><td>Odlíšenie názvu súboru alebo príkazu</td></tr>
+    </tbody>
+  </table>
+  <p>Počas písania si kedykoľvek stlač <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> a pozri si <strong>náhľad</strong>, či sa ti nadpisy a odrážky zobrazujú správne.</p>
+</section>
+
+<section id="krok4">
+  <h2>Krok 4 — Ručne napíš svoj <code>ZADANIE.md</code></h2>
+  <p>Do prázdneho súboru <code>ZADANIE.md</code> napíš hlavný nadpis (<code># Názov tvojej firmy</code>) a potom vlastnými slovami spracuj týchto <strong>6 sekcií</strong> (každá začína <code>##</code>):</p>
+
+  <div class="uloha">
+    <ol>
+      <li><strong><code>## 1. Účel</code></strong> — V 1–2 vetách napíš, čo tvoja firma robí a aký problém zákazníkovi rieši.</li>
+      <li><strong><code>## 2. Cieľová skupina a hlavná akcia</code></strong> — Kto bude stránku navštevovať? Akú <strong>jednu hlavnú vec</strong> má návštevník urobiť (napr. zavolať, požiadať o obhliadku, pozrieť cenník)?</li>
+      <li><strong><code>## 3. Používateľské príbehy</code></strong> — Napíš <strong>3 vety</strong> podľa vzoru: <em>„Ako [kto] chcem [čo], aby som [prečo].“</em> (Napr. ako majiteľ domu chcem vidieť orientačné ceny, aby som vedel, či si službu môžem dovoliť.)</li>
+      <li><strong><code>## 4. Štruktúra sekcií (zhora nadol)</code></strong> — Vypíš v odrážkach poradie sekcií na stránke: Hlavička s logom, Hero (nadpis + tlačidlo), Služby (vymenuj aspoň 3 konkrétne služby), Dôvera (ako prebieha spolupráca / ukážky práce), Cenník alebo orientačné ceny, Kontakt a päta.</li>
+      <li><strong><code>## 5. Čo v prvej verzii NEBUDE</code></strong> — Vypíš aspoň 2–3 veci, ktoré zatiaľ nechceš (napr. žiadne prihlasovanie, žiadny e-shop s platbou kartou, žiadny blog ani zložité animácie).</li>
+      <li><strong><code>## 6. Inšpirácia</code></strong> — Nájdi 1–2 reálne weby z podobnej oblasti a jednou vetou napíš, čo sa ti na nich páči a čo by si naopak urobil lepšie.</li>
+    </ol>
+  </div>
+
+  <div class="warn">
+    <strong>Bezpečnosť údajov:</strong> Do súboru nepíš cudzie osobné údaje ani skutočné telefónne čísla. Ak uvádzaš ukážkový kontakt, jasne ho označ, napr. <code>+421 900 123 456 (testovací kontakt)</code>.
+  </div>
+</section>
+
+<section id="krok5">
+  <h2>Krok 5 — Prvý rozhovor s AI (kritika zadania)</h2>
+  <p>Keď máš <code>ZADANIE.md</code> uložený (<kbd>Ctrl</kbd> + <kbd>S</kbd>) a skontrolovaný v náhľade:</p>
+  <div class="uloha">
+    <ol>
+      <li>Otvor svoj priečinok projektu v <strong>Antigravity</strong>.</li>
+      <li>Napíš agentovi vlastnú správu, v ktorej ho požiadaš, aby si prečítal tvoj súbor <code>ZADANIE.md</code> a skritizoval ho očami reálneho zákazníka — <strong>čo zákazníkovi chýba a čo je zbytočné</strong>. Výslovne mu napíš: <em>„Zatiaľ nevytváraj žiadny web ani kód.“</em></li>
+      <li>Prečítaj si odpoveď. Vyber <strong>1–2 užitočné pripomienky</strong>, ktoré dávajú zmysel, a <strong>ručne ich dopíš</strong> do svojho <code>ZADANIE.md</code>.</li>
+    </ol>
+  </div>
+  <div class="tip">
+    <strong>Nemusíš poslúchnuť každú radu AI!</strong> Ak ti AI navrhne niečo zbytočne zložité (napr. online rezervačný systém s platbou), pokojne to odmietni — šéf firmy si ty.
+  </div>
+</section>
+
+<section id="kontrola">
+  <h2>Kontrolný zoznam na koniec hodiny</h2>
+  <ul class="check">
+    <li>Mám založený priečinok projektu bez medzier a diakritiky.</li>
+    <li>Mám súbor <code>ZADANIE.md</code> napísaný ručne vo VS Code so správnym formátovaním (overené cez <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>).</li>
+    <li>V <code>ZADANIE.md</code> nechýba žiadna zo 6 častí (vrátane toho, čo na webe NEBUDE).</li>
+    <li>Poradil som sa s AI o kritike zadania a zapracoval som aspoň 1 vlastné zlepšenie.</li>
+  </ul>
+</section>
+
+</body>
+</html>

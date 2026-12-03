@@ -1,4 +1,9 @@
 02_github-repozitar_zadanie.html
+10_01_zadanie_markdown_zadanie.html
+10_02_znacka_logo_zadanie.html
+10_03_design_agents_skill_zadanie.html
+10_04_stavba_webu_html_zadanie.html
+10_05_kontrola_seo_github_zadanie.html
 AIP_03_pracovny_zosit_studenti.md
 AIP_04_tokeny_studenti.md
 AIP_06_automatizacia_gmail_zadanie.md

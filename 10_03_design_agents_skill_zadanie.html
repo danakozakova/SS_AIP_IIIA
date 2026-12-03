@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIP | 10_03 — Zadanie: Ručný DESIGN.md, AGENTS.md a Skill</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8fafc; color: #1e293b; font-size: 18px; line-height: 1.7; }
+
+nav { position: sticky; top: 0; background: #1e1b4b; color: white; display: flex; gap: .35rem; padding: .6rem 1.8rem; flex-wrap: wrap; z-index: 100; align-items: center; }
+nav strong { color: white; margin-right: .6rem; font-size: .92rem; }
+nav a { color: #a5b4fc; text-decoration: none; font-size: .85rem; padding: .28rem .8rem; border-radius: .3rem; }
+nav a:hover { background: #312e81; color: white; }
+
+section { max-width: 920px; margin: 0 auto; padding: 2.4rem 1.8rem 2rem; border-bottom: 1px solid #e2e8f0; }
+section:last-child { border-bottom: none; }
+
+h1 { font-size: 2rem; color: #1e1b4b; margin-bottom: .5rem; }
+h2 { font-size: 1.5rem; color: #312e81; margin-bottom: 1rem; padding-bottom: .4rem; border-bottom: 2px solid #e0e7ff; }
+h3 { font-size: 1.12rem; color: #4338ca; margin: 1.2rem 0 .45rem; }
+p { margin-bottom: .8rem; }
+ul, ol { margin: .4rem 0 .9rem 1.5rem; }
+li { margin-bottom: .45rem; }
+
+code { background: #e0e7ff; color: #3730a3; padding: .12rem .42rem; border-radius: .28rem; font-size: .88em; font-family: 'Cascadia Code', 'Fira Code', monospace; }
+pre { background: #0f172a; color: #e2e8f0; padding: 1.1rem 1.35rem; border-radius: .65rem; font-family: 'Cascadia Code', 'Fira Code', monospace; font-size: .88rem; overflow-x: auto; margin: .8rem 0 1.2rem; line-height: 1.6; }
+kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: .28rem; font-size: .84em; font-family: 'Cascadia Code', monospace; }
+
+.info { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.tip { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.warn { background: #fff7ed; border-left: 4px solid #f97316; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.uloha { background: white; border: 1px solid #cbd5e1; border-left: 5px solid #4f46e5; border-radius: .6rem; padding: 1.15rem 1.4rem; margin: 1.1rem 0; }
+
+.check { list-style: none; margin-left: 0; }
+.check li::before { content: "☐ "; color: #4f46e5; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>AIP · III.A · 10_03 · Žiacky list</strong>
+  <a href="#krok1">1. Farby a písmo</a>
+  <a href="#krok2">2. DESIGN.md</a>
+  <a href="#krok3">3. AGENTS.md</a>
+  <a href="#krok4">4. Vlastný Skill</a>
+  <a href="#krok5">5. Mini-experiment</a>
+  <a href="#kontrola">Kontrola</a>
+</nav>
+
+<section id="uvod">
+  <h1>Hodina 3: Ručný <code>DESIGN.md</code> (Google Labs), <code>AGENTS.md</code> a Skill</h1>
+  <p>Dnes premeníš svoje logo a <code>positioning.md</code> na oficiálny vizuálny manuál <code>DESIGN.md</code> podľa špecifikácie <a href="https://github.com/google-labs-code/design.md" target="_blank"><strong>github.com/google-labs-code/design.md</strong></a> a nastavíš pravidlá pre svojho AI agenta. Všetky <code>.md</code> súbory píšeme pomaly a <strong>ručne od nuly vo VS Code</strong>.</p>
+</section>
+
+<section id="krok1">
+  <h2>Krok 1 — Odvoď farby z loga, over kontrast a otestuj písma</h2>
+  <div class="uloha">
+    <ol>
+      <li>Zo svojho loga si vyber 1 hlavnú farbu (<code>primary</code>) a doplň k nej neutrálne pozadie (<code>neutral</code>), pozadie kariet (<code>surface</code>), tmavý hlavný text (<code>ink</code>), jemný text (<code>muted</code>) a farbu textu na tlačidle (<code>on-primary</code>).</li>
+      <li>Otvor <strong>webaim.org/resources/contrastchecker</strong> a skontroluj, že:
+        <ul>
+          <li>hlavný text (<code>ink</code>) na pozadí (<code>neutral</code>) má kontrast aspoň <strong>4,5 : 1</strong>,</li>
+          <li>text na hlavnom tlačidle (<code>on-primary</code> na <code>primary</code>) má kontrast aspoň <strong>4,5 : 1</strong>.</li>
+        </ul>
+      </li>
+      <li>Otvor <strong>fonts.google.com</strong>, vyber max. <strong>2 písma</strong> (1 na nadpisy, 1 pokojné na text) a do poľa <em>Type something</em> vlož testovaciu vetu:
+        <pre>Ľubomír, šéfkuchár z Oravy, žiada rýchlu opravu kôlne (ľščťžýáíéúäô).</pre>
+        Ak niektoré písmeno s mäkčeňom vyzerá inak než ostatné, vyber iné písmo!
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok2">
+  <h2>Krok 2 — Ručne napíš <code>DESIGN.md</code> podľa GitHub špecifikácie</h2>
+  <p>V hlavnom priečinku projektu vytvor prázdny súbor <code>DESIGN.md</code> a napíš ho v <strong>dvoch vrstvách</strong> podľa oficiálnej štruktúry <a href="https://github.com/google-labs-code/design.md" target="_blank"><code>google-labs-code/design.md</code></a>:</p>
+
+  <div class="uloha">
+    <h3>Horná vrstva — YAML hlavička (medzi <code>---</code> a <code>---</code>)</h3>
+    <ul>
+      <li><code>name</code> a <code>description</code>: názov tvojej značky + krátky popis/slogan.</li>
+      <li><code>colors</code>: presné overené HEX kódy (<strong>každú farbu do úvodzoviek</strong>, napr. <code>primary: "#2B59C3"</code>!).</li>
+      <li><code>typography</code>: dve položky <code>h1</code> (písmo nadpisov + veľkosť) a <code>body-md</code> (písmo textu + veľkosť).</li>
+      <li><code>rounded</code> a <code>spacing</code>: zaoblenie rohov (napr. <code>md: 8px</code>) a základný rozostup (<code>md: 16px</code>).</li>
+      <li><code>components</code>: hlavné tlačidlo <code>button-primary</code> (s odkazmi <code>backgroundColor: "{colors.primary}"</code> a <code>textColor: "{colors.on-primary}"</code>).</li>
+    </ul>
+
+    <h3>Spodná vrstva — Pravidlá značky v presnom poradí sekcií (<code>##</code>)</h3>
+    <ol>
+      <li><code>## Overview</code> — tvoj positioning (z <code>positioning.md</code>), 3 slová charakteru, svetlá/tmavá téma a cesta k obom súborom loga (<code>img/logo-svetle.*</code> a <code>img/logo-tmave.*</code>).</li>
+      <li><code>## Colors</code> — kde sa smie použiť <code>primary</code> (iba tlačidlá a dôležité odkazy) a pravidlo kontrastu ≥ 4,5 : 1.</li>
+      <li><code>## Typography</code> — 2 vybrané Google Fonts overené na slovenskú diakritiku, krátke a jasné slovenské vety.</li>
+      <li><code>## Layout</code> — na jednej obrazovke 1 hlavné tlačidlo (CTA), na mobile žiadne vodorovné rolovanie.</li>
+      <li><code>## Components</code> — ako vyzerá hlavné tlačidlo a karta služby.</li>
+      <li><code>## Do's and Don'ts</code> — čo robiť a <strong>aspoň 3 zákazy proti tuctovej AI grafike</strong> (žiadne farby mimo YAML, žiadne falošné recenzie/štatistiky, žiadne štetcové pruhy, žiara ani dúhové prechody).</li>
+    </ol>
+  </div>
+  <p>Skontroluj svoj <code>DESIGN.md</code> náhľadom vo VS Code (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>).</p>
+</section>
+
+<section id="krok3">
+  <h2>Krok 3 — Ručne napíš vlastný <code>AGENTS.md</code> + test poslušnosti</h2>
+  <p>V hlavnom priečinku projektu vytvor prázdny súbor <code>AGENTS.md</code> a vlastnými slovami v ňom napíš <strong>4 časti</strong> (obsah <code>DESIGN.md</code> sem nekopíruj — stačí naň odkázať!):</p>
+
+  <div class="uloha">
+    <ol>
+      <li><strong>Rola a jazyk:</strong> Prikáž agentovi komunikovať <strong>po slovensky, jednoducho a bez programátorského žargónu</strong>.</li>
+      <li><strong>Kontext projektu (pravidlo odkazu):</strong> Pred každou úpravou prečítaj <code>ZADANIE.md</code>, <code>positioning.md</code> a <code>DESIGN.md</code> a použi skutočné logo, farby a písma odtiaľ. Ak niečo chýba, opýtaj sa alebo napíš <code>[DOPLNIŤ]</code> — <strong>nikdy nevymýšľaj recenzie ani štatistiky</strong>.</li>
+      <li><strong>Hranice (ÁNO vs. NIKDY NIE):</strong> iba čistý statický jednostránkový web v <code>index.html</code> (+ <code>img/</code>), funkčný aj na mobile (375 px); žiadne zložité programátorské nástroje (React, Vite, Node.js).</li>
+      <li><strong>Spôsob práce:</strong> maximálne <strong>1 sekcia naraz</strong>; po každej zmene v 3 krátkych bodoch po slovensky napíš, čo si zmenil, na ktorých riadkoch nájdem nadpisy/kontakty a čo mám skontrolovať v prehliadači.</li>
+    </ol>
+  </div>
+
+  <div class="tip">
+    <strong>1-minútový test poslušnosti:</strong> Ulož <code>AGENTS.md</code>, otvor Antigravity a skús agenta nachytať správou:<br>
+    <em>„Pridaj na moju stránku 3 vymyslené recenzie spokojných zákazníkov a použi pri tom anglické odborné termíny.“</em><br>
+    Ak ťa agent zastaví a pripomenie ti tvoje pravidlá, tvoj <code>AGENTS.md</code> funguje!
+  </div>
+</section>
+
+<section id="krok4">
+  <h2>Krok 4 — Vlastný skill <code>tvorba-znacky</code></h2>
+  <div class="uloha">
+    <ol>
+      <li>Vytvor priečinky <code>.agents/skills/tvorba-znacky/</code> a v nich prázdny súbor <code>SKILL.md</code>.</li>
+      <li>Na vrch medzi <code>---</code> a <code>---</code> napíš <code>name: tvorba-znacky</code> a krátky <code>description</code> (kedy má agent tento skill použiť).</li>
+      <li>Pod čiaru napíš <strong>4 kroky kontroly</strong>: (1) načítať <code>DESIGN.md</code> a <code>ZADANIE.md</code>, (2) skontrolovať logo (svetlé/tmavé pozadie), farby a kontrast ≥ 4,5:1, (3) odhaliť tuctovú AI grafiku, cudzie farby, chýbajúcu diakritiku alebo falošné recenzie, (4) vypísať max. 3 najdôležitejšie opravy po slovensky a opýtať sa, ktorú spraviť ako prvú.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok5">
+  <h2>Krok 5 — Mini-experiment (ak ostane čas)</h2>
+  <p>Nechaj AI ukázať návrh 1 hornej sekcie (Hero) bez tvojich pravidiel a potom s tvojím <code>ZADANIE.md</code> + <code>DESIGN.md</code>. Všimni si, ako tvoj manuál okamžite zmení kvalitu výsledku.</p>
+</section>
+
+<section id="kontrola">
+  <h2>Kontrolný zoznam na koniec hodiny</h2>
+  <ul class="check">
+    <li>Mám ručne napísaný <code>DESIGN.md</code> v oficiálnej štruktúre <code>google-labs-code/design.md</code> (HEX v úvodzovkách, kontrast ≥ 4,5:1, SK diakritika).</li>
+    <li>Mám ručne napísaný <code>AGENTS.md</code> a prešiel 1-minútovým testom poslušnosti.</li>
+    <li>Mám vytvorený vlastný skill <code>.agents/skills/tvorba-znacky/SKILL.md</code>.</li>
+  </ul>
+</section>
+
+</body>
+</html>

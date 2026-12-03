@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIP | 10_05 — Zadanie: Kontrola, SEO/GEO a GitHub Pages</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: #f8fafc; color: #1e293b; font-size: 18px; line-height: 1.7; }
+
+nav { position: sticky; top: 0; background: #1e1b4b; color: white; display: flex; gap: .35rem; padding: .6rem 1.8rem; flex-wrap: wrap; z-index: 100; align-items: center; }
+nav strong { color: white; margin-right: .6rem; font-size: .92rem; }
+nav a { color: #a5b4fc; text-decoration: none; font-size: .85rem; padding: .28rem .8rem; border-radius: .3rem; }
+nav a:hover { background: #312e81; color: white; }
+
+section { max-width: 920px; margin: 0 auto; padding: 2.4rem 1.8rem 2rem; border-bottom: 1px solid #e2e8f0; }
+section:last-child { border-bottom: none; }
+
+h1 { font-size: 2rem; color: #1e1b4b; margin-bottom: .5rem; }
+h2 { font-size: 1.5rem; color: #312e81; margin-bottom: 1rem; padding-bottom: .4rem; border-bottom: 2px solid #e0e7ff; }
+p { margin-bottom: .8rem; }
+ul, ol { margin: .4rem 0 .9rem 1.5rem; }
+li { margin-bottom: .45rem; }
+
+code { background: #e0e7ff; color: #3730a3; padding: .12rem .42rem; border-radius: .28rem; font-size: .88em; font-family: 'Cascadia Code', 'Fira Code', monospace; }
+kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: .28rem; font-size: .84em; font-family: 'Cascadia Code', monospace; }
+
+.info { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.tip { background: #f0fdf4; border-left: 4px solid #22c55e; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.warn { background: #fff7ed; border-left: 4px solid #f97316; padding: 1rem 1.35rem; border-radius: 0 .5rem .5rem 0; margin: 1rem 0; }
+.uloha { background: white; border: 1px solid #cbd5e1; border-left: 5px solid #4f46e5; border-radius: .6rem; padding: 1.15rem 1.4rem; margin: 1.1rem 0; }
+
+.check { list-style: none; margin-left: 0; }
+.check li::before { content: "☐ "; color: #4f46e5; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>AIP · III.A · 10_05 · Žiacky list</strong>
+  <a href="#krok1">1. Kontrola webu</a>
+  <a href="#krok2">2. SEO a GEO</a>
+  <a href="#krok3">3. README + Denník</a>
+  <a href="#krok4">4. GitHub Pages</a>
+  <a href="#krok5">5. Obhajoba</a>
+</nav>
+
+<section id="uvod">
+  <h1>Hodina 5: Kontrola kvality, SEO/GEO a zverejnenie na GitHub Pages</h1>
+  <p>Finále tvojho projektu! Dnes svoj web dotiahneš do konca, otestuješ ho na mobile, pridáš základné údaje pre Google aj AI a zverejníš ho na živú webovú adresu.</p>
+</section>
+
+<section id="krok1">
+  <h2>Krok 1 — Kontrola očami zákazníka (mobil + skill <code>tvorba-znacky</code>)</h2>
+  <div class="uloha">
+    <ol>
+      <li>Otvor svoj <code>index.html</code> v prehliadači, stlač <kbd>F12</kbd> a zapni <strong>zobrazenie pre mobil</strong> (šírka <code>375 px</code>). Prejdi celú stránku zhora nadol — nesmie sa objaviť vodorovný posuvník ani rozbitý text.</li>
+      <li>Skontroluj všetky slovenské znaky (<code>ľ š č ť ž ý á í é ú ä ô</code>), funkčnosť odkazov v menu a klikateľný telefón/e-mail.</li>
+      <li>V Antigravity požiadaj agenta: <em>„Skontroluj môj <code>index.html</code> pomocou môjho skillu <code>tvorba-znacky</code> a vypíš max. 3 najdôležitejšie opravy.“</em></li>
+      <li>Oprav nájdené nedostatky (buď ručne vo VS Code, alebo jedným cieleným promptom).</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok2">
+  <h2>Krok 2 — Základy SEO a GEO v <code>index.html</code></h2>
+  <p>Otvor <code>index.html</code> vo VS Code a v hornej časti <code>&lt;head&gt;</code> skontroluj (prípadne doplň) tieto 3 veci:</p>
+  <div class="uloha">
+    <ul class="check">
+      <li><code>&lt;title&gt;</code> obsahuje názov tvojej firmy a hlavnú službu/mesto (nie „Document“ ani „My Website“).</li>
+      <li><code>&lt;meta name="description" content="..."&gt;</code> obsahuje 1–2 jasné slovenské vety o tom, čo ponúkaš a kde pôsobíš.</li>
+      <li>Každý obrázok (<code>&lt;img&gt;</code>) má zmysluplný slovenský popis v atribúte <code>alt="..."</code>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="krok3">
+  <h2>Krok 3 — Doplň finálny <code>AI-DENNIK.md</code> a krátky <code>README.md</code></h2>
+  <div class="uloha">
+    <ol>
+      <li>Do svojho <code>AI-DENNIK.md</code> dopíš záznam z dnešnej kontroly (čo si našiel na mobile alebo cez skill <code>tvorba-znacky</code> a ako si to opravil).</li>
+      <li>Vytvor v hlavnom priečinku krátky súbor <code>README.md</code> (3–5 riadkov): názov tvojho projektu, pre akú firmu web je a odkaz na živú stránku (doplníš hneď po kroku 4).</li>
+    </ol>
+  </div>
+</section>
+
+<section id="krok4">
+  <h2>Krok 4 — Zverejnenie na GitHub a GitHub Pages</h2>
+  <div class="uloha">
+    <ol>
+      <li>Prihlás sa na <strong>github.com</strong> a vytvor nový <strong>verejný (Public)</strong> repozitár s jednoduchým názvom bez medzier a diakritiky (napr. <code>elektro-orava</code>).</li>
+      <li>Nahraj do repozitára súbory svojho projektu (<code>index.html</code>, priečinok <code>img/</code>, <code>README.md</code>, <code>ZADANIE.md</code>, <code>DESIGN.md</code>, <code>AGENTS.md</code>, <code>AI-DENNIK.md</code>):
+        <ul>
+          <li><strong>Možnosť A:</strong> cez Git / Antigravity (ak to v učebni funguje).</li>
+          <li><strong>Možnosť B (vždy funguje):</strong> na stránke repozitára klikni <em>Add file → Upload files</em>, pretiahni súbory a potvrď tlačidlom <em>Commit changes</em>.</li>
+        </ul>
+      </li>
+      <li>V hornej lište repozitára klikni na <strong>Settings</strong> → vľavo <strong>Pages</strong> → pod <em>Branch</em> vyber <code>main</code> a priečinok <code>/ (root)</code> → klikni <strong>Save</strong>.</li>
+      <li>Počkaj 1–2 minúty, obnov stránku a otvor svoj živý odkaz <code>https://tvoje-meno.github.io/nazov-repozitara/</code> na PC aj <strong>na svojom mobile</strong>!</li>
+    </ol>
+  </div>
+
+  <div class="warn">
+    <strong>Nezobrazuje sa logo na internete?</strong> Skontroluj presný názov súboru (veľké/malé písmená) — ak je v <code>index.html</code> napísané <code>img/logo.png</code>, súbor v priečinku <code>img</code> sa nesmie volať <code>Logo.PNG</code>!
+  </div>
+</section>
+
+<section id="krok5">
+  <h2>Krok 5 — Priprav sa na 3-minútovú obhajobu</h2>
+  <p>Odošli živý odkaz na svoj web učiteľke podľa pokynu na hodine a priprav si stručne ukázať:</p>
+  <ul class="check">
+    <li>Živý web na GitHub Pages (na plátne aj na mobile).</li>
+    <li>Prečo si zvolil tento positioning, logo, farby a písmo (podľa <code>positioning.md</code> a <code>DESIGN.md</code>).</li>
+    <li>1 chybu, ktorú urobila AI a ty si ju opravil (z <code>AI-DENNIK.md</code>).</li>
+    <li>3 miesta v <code>index.html</code>, kde vieš sám upraviť nadpis, kontakt alebo cenu.</li>
+  </ul>
+  <div class="tip">
+    <strong>⭐ Bonus pre rýchlych (Stibůrkov trik — plagát z kódu):</strong> Požiadaj AI, aby podľa tvojho <code>DESIGN.md</code> a skutočného loga vytvorila jednoduchý <strong>reklamný plagát / leták v <code>plagat.html</code></strong> (hlavné sdělenie, 3 body, kontakt) — všimni si, že logo, farby aj slovenská diakritika sedia na 100 % bez tuctových „AI štetcov“!
+  </div>
+</section>
+
+</body>
+</html>
