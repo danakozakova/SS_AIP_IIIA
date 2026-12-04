@@ -39,44 +39,42 @@ kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: 
 
 <nav>
   <strong>AIP · III.A · 10_02 · Žiacky list</strong>
-  <a href="#krok1">1. Prieskum konkurencie</a>
-  <a href="#krok2">2. Positioning</a>
-  <a href="#krok3">3. Vizuálne smery</a>
-  <a href="#krok4">4. Vlastné logo</a>
+  <a href="#krok1">1. Prompt na značku a logo</a>
+  <a href="#krok2">2. Ručný positioning.md</a>
+  <a href="#krok3">3. Finálne logo (img/)</a>
   <a href="#kontrola">Kontrola</a>
 </nav>
 
 <section id="uvod">
   <h1>Hodina 2: Prieskum konkurencie, positioning a vlastné logo</h1>
-  <p>Dnes nejdeme slepo písať „urob mi logo“. Ideme pomaly a dôkladne podľa overeného postupu (<a href="https://stiburekmartin.cz/blog/zapomen-na-tuctovou-ai-grafiku" target="_blank">M. Stibůrek</a>): najprv preskúmame konkurenciu, nájdeme si vlastné miesto na trhu a až potom vytvoríme čisté logo, ktoré bude fungovať na svetlom aj tmavom pozadí.</p>
+  <p>Dnes nejdeme slepo písať „urob mi logo“. Opierame sa o otvorený štandard od Google Labs na GitHube: <a href="https://github.com/google-labs-code/design.md" target="_blank"><strong>github.com/google-labs-code/design.md</strong></a>.</p>
+  <div class="info">
+    <strong>Čo tento Google štandard rieši?</strong> Bežné AI výstupy bez jasných pravidiel pôsobia tuctovo — farby, tvary a štýl si model zakaždým vymýšľa nanovo. Štandard <code>DESIGN.md</code> dáva AI jasnú vizuálnu identitu a pravidlá, aby tvoje logo, farby aj celý web držali jednotný, profesionálny štýl.
+  </div>
 </section>
 
 <section id="krok1">
-  <h2>Krok 1 — Prieskum konkurencie (čo robia všetci rovnako?)</h2>
+  <h2>Krok 1 — Jeden premyslený prompt pre Antigravity (prieskum → positioning → logo)</h2>
+  <p>Otvor svoj priečinok projektu (s <code>ZADANIE.md</code>) v <strong>Antigravity</strong>. Všetko zadáš agentovi <strong>naraz v jednom prompte</strong> a potom s ním len iteruješ, kým neschváliš finálnu podobu. Tvoj prompt musí obsahovať tieto 4 časti:</p>
   <div class="uloha">
     <ol>
-      <li>Otvor svoj priečinok projektu (s <code>ZADANIE.md</code>) v <strong>Antigravity</strong> (príp. si pomôž vyhľadávaním na webe).</li>
-      <li>Napíš AI vlastný prompt, v ktorom ju požiadaš o prieskum <strong>5 až 10 podobných firiem</strong> v tvojom odbore (Slovensko / okolie). Pri každej nech krátko zhrnie:
-        <ul>
-          <li>komu predáva a čo sľubuje,</li>
-          <li>aké farby, symboly a štýl loga používa.</li>
-        </ul>
-      </li>
-      <li>Na záver nech AI jasne vypíše: <strong>čo robia všetky tie firmy rovnako</strong> (aké klišé opakujú) a <strong>kde je voľné miesto</strong>, ktorým sa môžeš odlíšiť ty.</li>
+      <li><strong>Prieskum konkurencie a positioning:</strong> uveď názov/tému svojej firmy a požiadaj AI najprv preskúmať <strong>5 až 10 podobných firiem</strong> v tvojom odbore (čo robia všetci rovnako, aké klišé opakujú) a z toho navrhnúť <strong>2 až 3 positioningy</strong> (pre koho presne, proti čomu sa vyhradzuješ, hlavný sľub jednou vetou a 3 slová charakteru).</li>
+      <li><strong>Odkaz na Google štandard:</strong> vlož do promptu priamo odkaz <code>https://github.com/google-labs-code/design.md</code> a výslovne napíš, že <strong>výsledné logo a vizuálny smer majú rešpektovať tento Google štandard</strong>.</li>
+      <li><strong>Zákaz tuctových AI klišé:</strong> požiadaj o <strong>2 až 3 odlišné vizuálne smery</strong> bez automatických štetcových pruhov, neónovej žiary, 3D efektov, dúhových prechodov či falošných odznakov (ak AI nemá obrázkový model, nech ponúkne slovný koncept alebo jednoduché čisté geometrické SVG a náčrt nech nevydáva za hotové logo).</li>
+      <li><strong>Iterácia s tebou (šéf firmy si ty):</strong> prikáž AI, nech negeneruje finálne logo naslepo — nech ti najprv ukáže návrhy a <strong>iteruje s tebou, kým neschváliš 1 positioning a 1 vizuálny smer</strong>.</li>
     </ol>
   </div>
 </section>
 
 <section id="krok2">
-  <h2>Krok 2 — Vyber si positioning a ručne napíš <code>positioning.md</code></h2>
+  <h2>Krok 2 — Ručne napíš <code>positioning.md</code> vo VS Code</h2>
   <div class="uloha">
     <ol>
-      <li>Požiadaj AI, aby z prieskumu navrhla <strong>2 až 3 rôzne positioningy</strong> (rôzne charaktery značky) a k nim prípadne aj návrhy názvu firmy.</li>
-      <li><strong>Iteruj s AI ako šéf firmy:</strong> vyber si jeden smer, uprav ho podľa seba (niečo škrtni, niečo spresni), kým s ním nie si 100 % spokojný.</li>
-      <li>Vo <strong>VS Code</strong> vytvor v priečinku projektu prázdny súbor <strong><code>positioning.md</code></strong> a <strong>ručne vlastnými slovami</strong> (nie copy-paste celého chatu!) doň zapíš:
+      <li>Keď si s AI doladil a schválil svoj positioning, vytvor vo <strong>VS Code</strong> v priečinku projektu prázdny súbor <strong><code>positioning.md</code></strong>.</li>
+      <li><strong>Ručne vlastnými slovami</strong> (nie slepým copy-paste celého chatu!) doň zapíš:
         <ul>
           <li><code># Positioning — Názov mojej firmy</code></li>
-          <li><code>## Čo robí konkurencia rovnako</code> (2–3 odrážky z tvojho prieskumu)</li>
+          <li><code>## Čo robí konkurencia rovnako</code> (2–3 odrážky z prieskumu)</li>
           <li><code>## Môj positioning</code> — pre koho presne, proti čomu sa vyhradzujem, hlavný sľub jednou vetou a <strong>3 slová charakteru</strong> (napr. <em>presný, čistý, lokálny</em>).</li>
         </ul>
       </li>
@@ -86,24 +84,7 @@ kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: 
 </section>
 
 <section id="krok3">
-  <h2>Krok 3 — Dva až tri vizuálne smery (bez AI klišé!)</h2>
-  <div class="uloha">
-    <ol>
-      <li>V tom istom rozhovore požiadaj AI, aby podľa tvojho schváleného <code>positioning.md</code> navrhla <strong>2 až 3 odlišné vizuálne smery</strong>: nápad na symbol loga, hlavnú farbu a celkový štýl.</li>
-      <li><strong>Povinné pravidlá v tvojom prompte:</strong>
-        <ul>
-          <li>každý smer sa musí jasne odlíšiť od konkurencie z prieskumu,</li>
-          <li><strong>zákaz automatických klišé:</strong> žiadne štetcové pruhy, neónová žiara, 3D efekty, dúhové prechody ani falošné odznaky,</li>
-          <li>ak AI nemá obrázkový model, nech navrhne slovný koncept alebo jednoduchý čistý geometrický SVG návrh (a náčrt nech nevydáva za hotové logo).</li>
-        </ul>
-      </li>
-      <li>Vyber si <strong>1 vizuálny smer</strong> a dolaď ho s AI, kým ti sedí k tvojej firme.</li>
-    </ol>
-  </div>
-</section>
-
-<section id="krok4">
-  <h2>Krok 4 — Finálne logo pre svetlé aj tmavé pozadie (v priečinku <code>img/</code>)</h2>
+  <h2>Krok 3 — Finálne logo pre svetlé aj tmavé pozadie (v priečinku <code>img/</code>)</h2>
   <div class="uloha">
     <ol>
       <li>Vytvor vo svojom priečinku projektu podpriečinok <code>img</code>.</li>
