@@ -32,6 +32,7 @@ https://www.priklad.sk/velmi-dlha-adresa?parameter=12345
 ```
 
 **Zapíš, čo si zistil(a):**
+
 - Zhoduje sa počet slov s počtom tokenov? ...............................................
 - Ktorý riadok mal najviac tokenov a prečo? ...............................................
 
@@ -59,6 +60,7 @@ Predstav si, že stôl udrží **iba posledné 4 riadky.** Postupne pridávame 8
 ```
 
 Po pridaní všetkých 8 viet odpovedz **iba z toho, čo ostalo na stole:**
+
 - Ako sa používateľ volá? .............
 - V akom jazyku chce odpoveď? .............
 - Na čo sa pripravuje / čo sa pýta? .............
@@ -75,6 +77,7 @@ Míňa sa **vstup** (tvoj prompt + prílohy + história) **aj výstup** (odpove�
 **Dôležité:** pri každej novej správe si model **znova načíta celú históriu** konverzácie vrátane príloh. Preto ani krátke „ďakujem" na konci dvojhodinového chatu s PDF nie je zadarmo.
 
 Spotrebu ovplyvňujú štyri veci:
+
 1. dĺžka tvojej otázky,
 2. veľkosť kontextu (súbory, história, obrázky),
 3. **použitý model,**
