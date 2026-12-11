@@ -4,6 +4,7 @@
 ## WEB - projekt
 
 [AIP_10_01_zadanie_markdown_zadanie.html](https://danakozakova.github.io/SS_AIP_IIIA/AIP_10_01_zadanie_markdown_zadanie.html)
+[10_02_znacka_logo_zadanie.html](https://danakozakova.github.io/SS_AIP_IIIA/10_02_znacka_logo_zadanie.html)
 
 ----------------
 
