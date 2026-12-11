@@ -33,6 +33,11 @@ kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: 
 
 .check { list-style: none; margin-left: 0; }
 .check li::before { content: "☐ "; color: #4f46e5; font-weight: 700; }
+
+table.ab { width: 100%; border-collapse: collapse; margin: .9rem 0; font-size: .92rem; }
+table.ab th, table.ab td { border: 1px solid #e2e8f0; padding: .45rem .7rem; text-align: left; vertical-align: top; }
+table.ab thead th { background: #eef2ff; color: #312e81; }
+table.ab td:first-child { font-weight: 600; color: #4338ca; white-space: nowrap; background: #f8fafc; }
 </style>
 </head>
 <body>
@@ -64,10 +69,27 @@ kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: 
       <li><strong>Iterácia s tebou (šéf firmy si ty):</strong> prikáž AI, nech negeneruje finálne logo naslepo — nech ti najprv ukáže návrhy a <strong>iteruje s tebou, kým neschváliš 1 positioning a 1 vizuálny smer</strong>.</li>
     </ol>
   </div>
+  <div class="tip">
+    <strong>Nech ti smery rovno vidno.</strong> Keď AI navrhne 2–3 vizuálne smery, požiadaj ju, aby ich vykreslila do súboru <code>nahlad-loga.html</code> — každý smer vedľa seba na <strong>svetlom aj tmavom páse</strong>. Otvoríš ho v prehliadači (dvojklik), porovnáš a vyberieš 1 víťazný smer — nie naslepo z textu v chate.
+  </div>
 </section>
 
 <section id="krok2">
   <h2>Krok 2 — Ručne napíš <code>positioning.md</code> vo VS Code</h2>
+  <div class="info">
+    <strong>Čo je positioning?</strong> Pre koho si, čo sľubuješ a aký máš charakter. Ten istý elektrikár môže mať dva úplne rôzne positioningy:
+    <table class="ab">
+      <thead>
+        <tr><th></th><th>Smer A</th><th>Smer B</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pre koho</td><td>majitelia starších domov na Orave</td><td>stavba nového domu, smart domácnosť</td></tr>
+        <tr><td>Hlavný sľub</td><td>prídeme na čas a upraceme po sebe</td><td>pripravíme ťa na modernú smart domácnosť</td></tr>
+        <tr><td>Charakter</td><td>spoľahlivý, čistý, lokálny</td><td>moderný, technický, perspektívny</td></tr>
+      </tbody>
+    </table>
+    Vyber si <strong>jeden</strong> smer — ten potom zapíšeš nižšie.
+  </div>
   <div class="uloha">
     <ol>
       <li>Keď si s AI doladil a schválil svoj positioning, vytvor vo <strong>VS Code</strong> v priečinku projektu prázdny súbor <strong><code>positioning.md</code></strong>.</li>
@@ -112,7 +134,7 @@ kbd { background: #1e293b; color: white; padding: .12rem .45rem; border-radius: 
   <ul class="check">
     <li>Urobil som prieskum aspoň 5 konkurenčných firiem a viem povedať, čím sa moja značka odlišuje.</li>
     <li>Mám ručne napísaný súbor <code>positioning.md</code> vo VS Code (overený cez <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>).</li>
-    <li>Porovnal som 2–3 vizuálne smery bez tuctových efektov (štetce, žiara, dúhové prechody).</li>
+    <li>Porovnal som 2–3 vizuálne smery v <code>nahlad-loga.html</code> (svetlý aj tmavý pás), bez tuctových efektov (štetce, žiara, dúhové prechody).</li>
     <li>V priečinku <code>img/</code> mám uložené obe varianty loga — pre svetlé aj tmavé pozadie (čisté SVG krivky alebo priehľadné PNG).</li>
   </ul>
 </section>
